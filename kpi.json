@@ -3,10 +3,10 @@
   "username": "Sals_mj",
   "snapshots": [],
   "status": {
-    "lastAttemptAt": "2026-12-25T01:13:42.600Z",
+    "lastAttemptAt": "2026-12-25T10:14:57.231Z",
     "lastSuccessAt": null,
     "error": {
-      "at": "2026-12-25T01:13:42.600Z",
+      "at": "2026-12-25T10:14:57.231Z",
       "message": "X_BEARER_TOKEN が設定されていません（GitHub の Secrets に登録してください）"
     }
   }
